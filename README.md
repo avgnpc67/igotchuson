@@ -56,9 +56,9 @@ Welcome to **igotuson** a simple, community-focused directory built for educatio
 - [PDF24](https://tools.pdf24.org/en/compress-pdf#s=1791286671919) - shrink PDF files by reducing image resolution and quality and removing unneeded data, **all adjustable**
 - [Annas Archive](https://shadowlibraries.github.io/DirectDownloads/AnnasArchive/)⭐ - free books
 - [Cobalt](https://cobalt.tools/)⭐ - Instagram, TikTok, Twitter/X
-- [Temp Email](https://temp-mail.org/en/) - https://temp-mail.org/en/
+- [Temp Email](https://temp-mail.org/en/)
 - [Z-Library](https://z-library.biz/)⭐ - A massive repository for e-books, articles, and academic texts.
-
+- [Spotify free ad blocking 101](https://www.reddit.com/r/Piracy/comments/x8ri64/the_ultimate_spotify_ad_blocking_guide_windows/)⭐ - trick hv to reapplied if u update spotify
 ***
 
 ## Software 

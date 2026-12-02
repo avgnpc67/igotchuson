@@ -25,8 +25,8 @@ Welcome to **igotuson** a simple, community-focused directory built for educatio
 - [ALL IN ONE ADULT SITES](https://theporndude.com/)⭐ - 1000+ sites
 - [OXAAM](https://www.oxaam.com/index.php)⭐ - free/cheapest subscription (no scam or illegal)
 - [World Monitor](https://www.worldmonitor.app/) - Real-time geopolitical intelligence dashboard
-- [Awesome Piracy](https://github.com/Shakil-Shahadat/awesome-piracy) - advance version of this repository / page
-  
+- [Awesome Piracy](https://github.com/Shakil-Shahadat/awesome-piracy) - advance version of this repository / page 1
+- [Piracy Megathread](https://www.reddit.com/r/Piracy/wiki/megathread/) - advance version of this repository / page 2
  ***
  
 ## Webseries Anime Movies

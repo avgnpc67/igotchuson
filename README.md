@@ -65,6 +65,8 @@ Welcome to **igotuson** a simple, community-focused directory built for educatio
 **for mobile**
 - [Morphe](https://morphe.software/)⭐ - download the open-source Android premium Youtube / Youtube music / Reddit
 - [Anilab](https://www.anilab.org/)⭐ - Watch Anime Online for Free on Android and iOS
+- [Material You App List](https://myal.vercel.app/)⭐ - github apps and apps boost
+
 
 **for pc**
 - [Zen browser](https://zen-browser.app/)⭐ - beautifully designed, privacy-focused, and packed with features **top notch experience**

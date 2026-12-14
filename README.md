@@ -38,7 +38,7 @@ Welcome to **igotuson** a simple, community-focused directory built for educatio
 - [Series Graph](https://seriesgraph.com/) - ratings into visual, episode-by-episode heatmaps and charts
 - [Subsource](https://subsource.net/) - free subtitle download platform for movies, TV series, and anime, multilingual options
 - [Multimovies](https://m1.multimovies.courses/series/indias-got-latent) - **INDIA'S GOT LATENT** members only eps for free
-
+- [movies streaming app](https://github.com/topics/movies-app-android)⭐ - Android app for streaming movies, TV series & anime **js download first one**
 ***
 ## AI
 - [AI tools for beginners](https://www.lindy.ai/blog/ai-platforms)⭐ - 18+ Best AI Tools & Platforms 

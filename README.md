@@ -41,7 +41,8 @@ Welcome to **igotuson** a simple, community-focused directory built for educatio
 - [movies streaming app](https://github.com/topics/movies-app-android)⭐ - Android app for streaming movies, TV series & anime **js download first one**
 ***
 ## AI
-- [AI tools for beginners](https://www.lindy.ai/blog/ai-platforms)⭐ - 18+ Best AI Tools & Platforms 
+- [AI tools for beginners](https://www.lindy.ai/blog/ai-platforms)⭐ - 18+ Best AI Tools & Platforms
+- [all free AI tools at one place](https://openrouter.ai/settings/profile)⭐ - js sign up and all free to go 
 - [AI tools for experienced](https://www.aixploria.com/en/free-ai/) - 6,139+ AI tools analyzed and listed
 - [AI Fiesta](https://aifiesta.ai/) - World's Best AI Models & Tools. One Subscription.
 - [AI Arena](https://arena.ai/) - web-based platform used to test, compare, and rank artificial intelligence models *free*

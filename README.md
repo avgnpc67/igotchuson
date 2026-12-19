@@ -60,6 +60,8 @@ Welcome to **igotuson** a simple, community-focused directory built for educatio
 - [Temp Email](https://temp-mail.org/en/)
 - [Z-Library](https://z-library.biz/)⭐ - A massive repository for e-books, articles, and academic texts.
 - [Spotify free ad blocking 101](https://www.reddit.com/r/Piracy/comments/x8ri64/the_ultimate_spotify_ad_blocking_guide_windows/)⭐ - trick hv to reapplied if u update spotify
+- [yt mp3 downloder](https://y2-mate.sc/) - no sign up, free
+- [Clideo](https://clideo.com/) - Video and audio editor & tools
 ***
 
 ## Software 
